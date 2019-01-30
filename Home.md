@@ -1,5 +1,7 @@
 Dataset for  the CTW Competition 2019:
+
 Creative Commons Attribution 4.0 International Public License,  with Attribution CC BY
+
 By Maximilian Arnold, Marc Gauger,  Jakob Hoydis, and Stephan ten Brink.
 Contact: arnold / gauger / tenbrink@inue.uni-stuttgart.de
 
