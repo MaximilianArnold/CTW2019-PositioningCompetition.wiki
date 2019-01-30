@@ -1,6 +1,3 @@
-Welcome to the CTW2019-Positioning Competition wiki!
-******
-
 Dataset for  the CTW Competition 2019:
 
 By Maximilian Arnold, Marc Gauger,  Jakob Hoydis, and Stephan ten Brink.
