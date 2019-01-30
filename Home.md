@@ -1,5 +1,6 @@
 Welcome to the CTW2019-PositioningCompetition wiki!
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+***
+
 Dataset for  the CTW Competition 2019:
 
 By Maximilian Arnold, Marc Gauger,  Jakob Hoydis, and Stephan ten Brink.
@@ -10,13 +11,13 @@ It is licensed under the GPLv2 license. If you in any way use this code for rese
 
 Paper: [1] Novel Massive MIMO Channel Sounding Data Applied to Deep Learning-based Indoor Positioning, SCC 2019 (available on arxiv)
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+***
 Required software environment to run example notebook:
 
 -  Python, Keras, Numpy, Jupiter (Best to start at https://colab.research.google.com/)
 -  Please note that we cannot offer a comprehensive tech support, but google and tensorflow should be fine to get you going
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+***
 
 How to get started:
 - The description of the Competition and Dataset is in the Folder "0_CompetitionDescription"; Please read carefully. If you are interested in how to measurement was done see [1]. 
@@ -29,14 +30,14 @@ How to get started:
   Tere is a position and channel mat file + SNR file. Be careful with dimensions, Antennas there are 16, subcarriers 924, train is (17486 long). 2000 for test. Use print shape to be sure.
   the first index shows the order for each channel to each position. 16 antennas were measured and 924 subcarriers used; COMPLEX Coefficients please be careful!
   
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+***
 
 How to compete:
 
 - Please send your prediction on the h_Estimated_Test.mat to arnold@inue.uni-stuttgart.de
 - Only 3 predictions are allowed and a feedback for the MSE for the distance will be given.
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+***
 
 Now get started and we wish you the best luck and enough coffee!
 
