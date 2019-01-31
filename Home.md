@@ -34,8 +34,12 @@ There is a position and channel mat file + SNR file. Be careful with dimensions,
 
 How to compete:
 
-- Please send your prediction on the h_Estimated_Test.mat to arnold@inue.uni-stuttgart.de
-- Only 3 predictions are allowed and a feedback for the MSE for the distance will be given.
+In the morning of May 26.5.2019, at IEEE CTW, a set of test data will be distributed. Participating teams may run their algorithms on this test data set, and submit their
+estimated position coordinates to  \\
+\texttt{data-competition@inue.uni-stuttgart.de} no later than 20:00.
+Winners will be determined by the organizers by evaluating and comparing the root-mean-square position error. (Ground truth will not be available to the
+participants, and the test dataset will not be available before the conference. It will be averaged over all test positions)
+
 
 ******
 
