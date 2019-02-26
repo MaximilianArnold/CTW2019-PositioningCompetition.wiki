@@ -1,4 +1,4 @@
-1. Can we assume the spacing of the antenna elements is half the wavelength? If not, may we have some information about the array geometry?
+1.) Can we assume the spacing of the antenna elements is half the wavelength? If not, may we have some information about the array geometry?
 - Yes it is, half a wavelength for the frequency 1.25GHz. Antenna geometry is as follows the first 8 indices for the channel estimates are the upper antennas and the other 8 are the lower antennas. As a description:
                                           1  2  3  4  5  6  7  8
                                           9 10 11 12 13 14 15 16
