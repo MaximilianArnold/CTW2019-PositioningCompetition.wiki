@@ -1,1 +1,10 @@
-Here some FAQ comes
+1. Can we assume the spacing of the antenna elements is half the wavelength? If not, may we have some information about the array geometry?
+- Yes it is, half a wavelength for the frequency 1.25GHz. Antenna geometry is as follows the first 8 indices for the channel estimates are the upper antennas and the other 8 are the lower antennas. As a description:
+                                          1  2  3  4  5  6  7  8
+                                          9 10 11 12 13 14 15 16
+For a figure, see the flyer.
+
+
+2.) Is the phase that each oscillator introduces to the signal is the same for all the oscillators?
+- All antennas are feed by only one clock source, which is the same for the oscilloscope. Offsets through clock line lengths are estimated (auto-coherent) and were removed per antenna. Short answer: Yes. 
+ As a hint: We have the same length for all clock lengths on the board, but as the clock is cascaded you have the phase constant only for one board. 
