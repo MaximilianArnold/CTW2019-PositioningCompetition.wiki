@@ -8,3 +8,6 @@ For a figure, see the flyer.
 2.) Is the phase that each oscillator introduces to the signal is the same for all the oscillators?
 - All antennas are feed by only one clock source, which is the same for the oscilloscope. Offsets through clock line lengths are estimated (auto-coherent) and were removed per antenna. Short answer: Yes. 
  As a hint: We have the same length for all clock lengths on the board, but as the clock is cascaded you have the phase constant for one board only (if you do not correct it).
+
+3.) In which order are provided elements in the channel vector "h_Estimated" related to subcarrier indices?
+1 to 511, -512 to 0.
