@@ -10,4 +10,7 @@ For a figure, see the flyer.
  As a hint: We have the same length for all clock lengths on the board, but as the clock is cascaded you have the phase constant for one board only (if you do not correct it).
 
 3.) In which order are provided elements in the channel vector "h_Estimated" related to subcarrier indices?
-1 to 511, -512 to 0.
+- 1 to 511, -512 to 0.
+
+4.) What does the testing data consist of?
+- It consists of 2000 h_Estimated channels with their corresponding positions and SNRs.  Keep in mind they are randomly picked out of the original dataset.
