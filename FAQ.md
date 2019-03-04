@@ -13,4 +13,4 @@ For a figure, see the flyer.
 - 1 to 511, -512 to 0.
 
 4.) What does the testing data consist of?
-- It consists of 2000 h_Estimated channels with their corresponding positions and SNRs.  Keep in mind: they are randomly picked out of the original dataset.
+- It consists of 2000 h_Estimated channels with their corresponding positions and SNRs.  Keep in mind: They do not move along a given trajectory.
