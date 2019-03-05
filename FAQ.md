@@ -18,7 +18,7 @@ For a figure, see the flyer.
 - It consists of 2000 h_Estimated channels with their corresponding positions and SNRs.  Keep in mind: The test data is shuffled.
 
 5.) Where is the origin of the data set?
- -The origin of the data set is the tachymeter, which was standing in the corner.
+- The origin of the data set is the tachymeter, which was standing in the corner.
 
 6.) What was the transmitting antenna?
  - A dipole matching the polarization of the array.
