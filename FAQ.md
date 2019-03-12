@@ -3,9 +3,13 @@
 Take the FileID- of the link e.g. 1Ldk7Kz178Q7r6J7PwhIvVj_GIQUEoTls and create the following Bash Script
 
 `#!/bin/bash`
+
 `fileid="1Ldk7Kz178Q7r6J7PwhIvVj_GIQUEoTls"`
+
 `filename="MyFile.csv"`
+
 `curl -c ./cookie -s -L "https://drive.google.com/uc?export=download&id=${fileid}" > /dev/null`
+
 `curl -Lb ./cookie "https://drive.google.com/uc?export=download&confirm=`awk '/download/ {print $NF}' ./cookie`&id=${fileid}" -o ${filename}`
 
 
