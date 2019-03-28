@@ -23,7 +23,7 @@ https://stackoverflow.com/questions/48133080/how-to-download-a-google-drive-url-
                                           1  2  3  4  5  6  7  8
                                           9 10 11 12 13 14 15 16
 
-For a figure, see the flyer.
+For a figure, see the flyer. Antenna X, Y, Z = (3.5,-3.15,1.8)m Center Antenna.
 
 
 2.) Is the phase that each oscillator introduces to the signal is the same for all the oscillators?
