@@ -42,6 +42,10 @@ For a figure, see the flyer. Antenna X, Y, Z = (3.5,-3.15,1.8)m Center Antenna.
 6.) What was the transmitting antenna?
  - A dipole matching the polarization of the array.
 
+7.) Output Data Format:
+You will get two files with channels and for each channel a position in x,y should be given in any format you like 
+(Dat, Mat, Np.Array,..) . I would prefer np.array or mat.
+
 
 
 
