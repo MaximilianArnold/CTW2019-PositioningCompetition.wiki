@@ -44,7 +44,8 @@ For a figure, see the flyer. Antenna X, Y, Z = (3.5,-3.15,1.8)m Center Antenna.
 
 7.) Output Data Format:
 You will get two files with channels and for each channel a position in x,y should be given in any format you like 
-(Dat, Mat, Np.Array,..) . I would prefer np.array or mat.
+(Dat, Mat, Np.Array,..) . I would prefer np.array or mat. They should be named exactly as the channel files just with
+h_Estimated replaced by r_Position.
 
 
 
