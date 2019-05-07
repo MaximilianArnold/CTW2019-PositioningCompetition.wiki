@@ -34,7 +34,7 @@ For a figure, see the flyer. Antenna X, Y, Z = (3.5,-3.15,1.8)m Center Antenna.
 - 1 to 511, -512 to 0.
 
 4.) What does the testing data consist of?
-- It consists of 2000 h_Estimated channels with their corresponding positions and SNRs.  Keep in mind: The test data is shuffled.
+- It consists of 2000 h_Estimated channels with their corresponding positions and SNRs.  Keep in mind: The test data is shuffled. The evaluation will be over the mean squared error.
 
 5.) Where is the origin of the data set?
 - The origin of the data set is the tachymeter, which was standing in the corner.
