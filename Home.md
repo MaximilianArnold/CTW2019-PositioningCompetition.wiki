@@ -1,6 +1,6 @@
 Dataset for  the CTW Competition 2019:
 
-By Maximilian Arnold, Marc Gauger,  Jakob Hoydis, and Stephan ten Brink.
+By Maximilian Arnold, Marc Gauger, and Stephan ten Brink.
 Contact: arnold / gauger / tenbrink@inue.uni-stuttgart.de
 
 This code and dataset is provided for the CTW Competition: Indoor user localisation.
