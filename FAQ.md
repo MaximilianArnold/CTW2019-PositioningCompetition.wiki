@@ -1,3 +1,5 @@
+See 8. as this one is new
+
 0.) How to download Files in Terminal of GDrive
 
 Take the FileID- of the link e.g. 1Ldk7Kz178Q7r6J7PwhIvVj_GIQUEoTls and create the following Bash Script
@@ -27,8 +29,9 @@ For a figure, see the flyer. Antenna X, Y, Z = (3.5,-3.15,1.8)m Center Antenna.
 
 
 2.) Is the phase that each oscillator introduces to the signal is the same for all the oscillators?
-- All antennas are feed by only one clock source, which is the same for the oscilloscope. Offsets through clock line lengths are estimated (auto-coherent) and were removed per antenna. Short answer: Yes. 
- As a hint: We have the same length for all clock lengths on the board, but as the clock is cascaded you have the phase constant for one board only (if you do not correct it).
+- All antennas are feed by only one clock source, which is the same for the oscilloscope. Offsets through clock line lengths are estimated (auto-coherent) and were removed per antenna. 
+
+
 
 3.) In which order are provided elements in the channel vector "h_Estimated" related to subcarrier indices?
 - 1 to 511, -512 to 0.
@@ -46,6 +49,21 @@ For a figure, see the flyer. Antenna X, Y, Z = (3.5,-3.15,1.8)m Center Antenna.
 You will get two files with channels and for each channel a position in x,y should be given in any format you like 
 (Dat, Mat, Np.Array,..) . I would prefer np.array or mat. They should be named exactly as the channel files just with
 h_Estimated replaced by r_Position.
+
+8.) Thanks to one group's feedback that has been  working with the data using classic signal processing techniques, we have improved the carrier frequency offset (CFO) compensation of the raw data, so that spatial consistency with respect to carrier phase is (more) strictly achieved. 
+
+To use the new data, it is easiest to download  the updated data set (only h_Estimated needs to be updated, the corresponding position index is still the same)
+
+Mat:  https://drive.google.com/open?id=1zMHtrTjr9Uf08Jh2yo24ufsyi-9iQfFD
+Npy: https://drive.google.com/open?id=1Uv4Ys-jJCtsiBgl5w7YYASyAmh8_lT7d
+
+Optionally, you may use the previous data set, and use a "phase fine-tuning file", 
+
+Mat: https://drive.google.com/open?id=1AafcU5kr-tm8LIzXZ0slNaOu_QkXohUI
+whatever is easier for your setup.
+
+Interestingly, the neural network-based approaches still work quite well with the residual CFO.
+We hope that this even further improves your results, as we now have a rough CFO-compensated and a  fine CFO-compensated data set and sorry for any confusion this may have caused with, particularly, the classic schemes. 
 
 
 
